@@ -8,5 +8,6 @@ App(
     fap_category="Sub-GHz",
     fap_icon="simu_hz_monitor.png",
     fap_version="1.0",
+    fap_author="aojald",
     fap_description="Listen to a Simu remote and show up, down, my, and the remote id.",
 )

@@ -6,7 +6,7 @@ It listens at 433.42 MHz and shows which key was pressed, plus the remote id. It
 
 The screen is 128×64, one bit. The remote is drawn in pixel art: up arrow, black My bar, down arrow.
 
-![Simu Remote Reader, My key pressed](screenshot.png)
+![Simu Remote Reader waiting for a key](screenshots/ss0.png)
 
 ## What you see
 
